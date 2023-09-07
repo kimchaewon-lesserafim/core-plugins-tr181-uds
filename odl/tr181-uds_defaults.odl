@@ -1,0 +1,14 @@
+%populate {
+    object UnixDomainSockets{
+        object UnixDomainSocket {
+            instance add (1, "broker-agent") {
+                parameter Mode = "Listen";
+                parameter Path = "$(BROKER_AGENT_SOCK)";
+            }
+            instance add (2, "broker-controller") {
+                parameter Mode = "Listen";
+                parameter Path = "$(BROKER_CONTROLLER_SOCK)";
+            }
+        }
+    }
+}

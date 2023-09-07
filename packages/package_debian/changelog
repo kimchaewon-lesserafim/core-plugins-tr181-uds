@@ -1,0 +1,18 @@
+tr181-uds (0.1.1) unstable; urgency=medium
+
+  * Make components available on gitlab.softathome.com
+
+ -- SAH bot <sahbot@softathome.com>  Thu, 07 Sep 2023 12:58:02 +0000
+
+tr181-uds (0.1.0) unstable; urgency=medium
+
+  * [IMTP] Implement IMTP communication as specified in TR-369
+
+ -- SAH bot <sahbot@softathome.com>  Mon, 03 Jul 2023 15:33:47 +0000
+
+tr181-uds (0.0.0) unstable; urgency=medium
+
+  * Initial release
+
+ -- SoftAtHome <support.opensource@softathome.com>  Wed, 6 Jun 2023 10:29:17 +0100
+ 

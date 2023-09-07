@@ -1,0 +1,9 @@
+Source: tr181-uds
+Section: devel
+Priority: optional
+Maintainer: SoftAtHome <support.opensource@softathome.com>
+
+Package: tr181-uds
+Architecture: amd64
+Depends: ${shlibs:Depends}
+Description: TR-181 UnixDomainSockets plugin

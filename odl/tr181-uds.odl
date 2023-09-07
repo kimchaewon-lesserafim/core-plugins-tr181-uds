@@ -1,0 +1,16 @@
+%config {
+    name = "tr181-uds";
+
+    // main files
+    definition_file = "${name}_definition.odl";
+    dm-defaults = "${cfg-dir}/${name}/defaults/${name}_defaults.odl";
+}
+
+import "${name}.so" as "${name}";
+
+include "${definition_file}";
+&include "${dm-defaults}";
+
+%define {
+    entry-point tr181-uds.uds_main;
+}
