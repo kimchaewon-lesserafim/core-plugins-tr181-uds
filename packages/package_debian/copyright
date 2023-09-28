@@ -1,6 +1,6 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: tr181-uds
-Source: https://gitlab.com/https://gitlab.softathome.com/ext_prpl/components/tr181-uds
+Source: https://gitlab.com/prpl-foundation/components/core/plugins/tr181-uds
 
 Files: *
 Copyright: 2020 SoftAtHome
