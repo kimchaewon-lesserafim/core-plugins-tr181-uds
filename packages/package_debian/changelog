@@ -1,3 +1,9 @@
+tr181-uds (0.1.2) unstable; urgency=medium
+
+  * Opensource component
+
+ -- SAH bot <sahbot@softathome.com>  Thu, 28 Sep 2023 15:17:05 +0000
+
 tr181-uds (0.1.1) unstable; urgency=medium
 
   * Make components available on gitlab.softathome.com
