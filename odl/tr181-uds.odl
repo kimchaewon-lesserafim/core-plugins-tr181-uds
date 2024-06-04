@@ -5,7 +5,7 @@
 
     // main files
     definition_file = "${name}_definition.odl";
-    dm-defaults = "${cfg-dir}/${name}/defaults/${name}_defaults.odl";
+    dm-defaults = "${prefix}${cfg-dir}/${name}/defaults/${name}_defaults.odl";
 }
 
 import "${name}.so" as "${name}";
