@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## Release v0.3.0 - 2025-06-04(06:43:45 +0000)
+
+### Other
+
+- adapt synt to prpl-foundation
+- [AppAmor][tr181-uds] AppAmor profile should be created for tr181-uds
+
 ## Release v0.2.1 - 2024-04-10(07:12:08 +0000)
 
 ### Changes
